@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "759921688634",
+    "project_id": "onlineapp-bfecf",
+    "storage_bucket": "onlineapp-bfecf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:759921688634:android:0402d3c7c61884e7a97503",
+        "android_client_info": {
+          "package_name": "com.example.online"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDxE3ksORfSPwYc22ECVJD_eBkXS3lBBxs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

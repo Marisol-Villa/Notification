@@ -1,0 +1,64 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+
+    <ImageView
+        android:id="@+id/imgUser"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:src="@drawable/canasta"
+        android:layout_gravity="center"
+        android:layout_marginTop="50dp"
+        />
+
+    <EditText
+        android:id="@+id/etNombre"
+        android:layout_width="match_parent"
+        android:layout_height="62dp"
+        android:textStyle="italic"
+        android:hint="Ingresa nombre"
+        android:layout_marginTop="50dp"/>
+
+    <EditText
+        android:id="@+id/etApellidos"
+        android:layout_width="match_parent"
+        android:layout_height="73dp"
+        android:textStyle="italic"
+        android:hint="Ingresa apellido"
+        android:layout_marginTop="20dp"/>
+
+    <Button
+        android:id="@+id/btnFecha"
+        android:layout_width="match_parent"
+        android:layout_height="65dp"
+        android:backgroundTint="#188518"
+        android:textStyle="italic"
+        android:layout_marginTop="30dp"
+        android:text="Fecha"
+        android:drawableStart="@drawable/calendar"
+        android:drawablePadding="8dp"
+        android:paddingStart="100dp"
+        android:paddingEnd="100dp"/>
+
+
+    <Button
+        android:id="@+id/btnHora"
+        android:layout_width="match_parent"
+        android:layout_height="65dp"
+        android:textStyle="italic"
+        android:backgroundTint="#188518"
+        android:text="Hora" />
+
+    <Button
+        android:id="@+id/btnRegistrar"
+        android:layout_width="match_parent"
+        android:layout_height="65dp"
+        android:backgroundTint="#188518"
+        android:textStyle="italic"
+        android:text="Registrar" />
+
+
+</LinearLayout>
